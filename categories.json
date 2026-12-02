@@ -1,22 +1,22 @@
 {
-  "version": 1,
+  "version": 2,
   "wheels": [
-    { "name": "Popular", "items": ["Zomba", "Dieci", "OEM", "Draco", "Cristiano", "Tunica", "Chakram", "Septem", "Kalos", "Apex", "Sunset 1986", "Spiralis", "Hikari P5", "Yankii RL", "Gripstride HX", "Dieci-Oro"] },
-    { "name": "Pro picks", "items": ["OEM", "Zomba", "Dieci", "Draco", "Cristiano", "Tunica", "Septem", "Chakram", "Kalos", "Rival"] },
-    { "name": "Clean", "items": ["OEM", "Tunica", "Dieci", "Stern", "Veloce", "Lowrider", "Septem", "Kalos", "Spyder", "Lucci", "Almas", "Zeta", "Chrono", "K2", "Apex"] },
-    { "name": "Animated", "items": ["*: Infinite", "*: Holographic"] },
-    { "name": "Casual", "items": ["Sweet Tooth", "Doughnut", "Peppermint", "Watermelon", "Christmas Wreath", "Stuffed Crust", "Cupcake", "Hamster", "Shark Attack", "8-Ball", "Kiwi", "Llama", "Nomster", "Moonpaw", "Yolky"] }
+    { "name": "Pro picks", "items": ["OEM", "Zomba", "Dieci", "Cristiano"] }
   ],
   "boosts": [
-    { "name": "Popular", "items": ["(Alpha Reward) Gold Rush", "Standard", "Sparkles", "Hypernova", "Ion", "Nitrous", "Plasma", "Tachyon", "Neo-Thermal", "Dark Matter", "Flamethrower", "Toon Smoke", "Bubbles", "Accelerato", "Proton", "Helios", "Magmus"] },
-    { "name": "Pro picks", "items": ["Standard", "(Alpha Reward) Gold Rush", "Sparkles", "Hypernova", "Ion", "Nitrous", "Tachyon", "Dark Matter", "Neo-Thermal", "Thermal", "Proton"] },
-    { "name": "Clean", "items": ["Standard*", "Sparkles", "Ion*", "Nitrous", "Burnout", "Thermal*", "Tachyon", "Neo-Thermal", "Hypernova", "Dark Matter", "Supernova", "Quasar", "Cold Fusion"] },
-    { "name": "Casual", "items": ["Bubbles", "Confetti", "Money", "Rainbow", "Slime", "Snowflakes", "Sweet Tooth", "Taco", "Popcorn", "Pickle", "Watermelon", "Candy Corn", "Hearts", "Fish", "Toon Smoke", "Toon Flame", "Feather", "Flowers", "Party Horn", "Funfetti", "Unicorn Juice", "Candyfloss", "Xmas Lights"] }
+    { "name": "Pro picks", "items": ["(Alpha Reward) Gold Rush", "Sparkles", "Standard"] }
   ],
   "decals": [
-    { "name": "Popular", "items": ["20XX", "Interstellar", "Hexed", "Heatwave", "Dissolver", "Labyrinth", "Wet Paint", "Mainframe", "Tiger Tiger", "Cosmological", "Constella", "Neural Network", "Fire God", "Pollo Caliente", "Bubbly", "Ripped Comic"] },
-    { "name": "Pro picks", "items": ["Interstellar", "20XX", "Heatwave", "Labyrinth", "Dissolver", "Hexed", "Wet Paint", "Mainframe", "Stripes", "Ombre"] },
-    { "name": "Clean", "items": ["Stripes", "Ombre", "Lightning", "Flames", "Stars", "Tech", "Vector", "Dot Matrix", "Reel Life", "Snakeskin", "Wings", "Distortion", "Tribal", "Multichrome"] },
-    { "name": "Casual", "items": ["Sticker Bomb", "Watermelon", "Skulls", "Huntress", "Kana", "Dragon", "Tumbling Blocks", "Martian Wind", "Lo Freq", "Merc with a Motor", "Bubbly", "Pollo Caliente"] }
+    { "name": "Pro picks", "items": [
+      "Interstellar", "20XX", "Storm Watch",
+      "Team Vitality (2026)", "Karmine Corp (2026)", "Team Falcons (2026)", "Gentle Mates (2026)", "NRG (2026)",
+      "Spacestation Gaming (2026)", "Dignitas (2026)", "Furia (2026)", "Gen.G (2026)", "Shopify Rebellion (2026)",
+      "TSM (2026)", "Twisted Minds (2026)", "Ninjas In Pyjamas (2026)", "PWR (2026)", "Wildcard (2026)",
+      "KC Pioneers (2026)", "Geekay Esports (2026)", "FUT Esports (2026)",
+      "Huntress", "Ombre", "Hardline", "Zeus", "Edge Burst", "Slimline", "Hex Tide",
+      "Shisa", "Lone Wolf", "Griffon", "Kilowatt",
+      "MDGA", "Pollo Caliente", "Royalty", "Aqueous", "Distortion",
+      "Turbo", "Falchion", "Heiwa", "Shibuya", "Turbo Huntress", "Vice"
+    ] }
   ]
 }
