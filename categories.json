@@ -1,23 +1,42 @@
 {
   "version": 2,
   "wheels": [
-    { "name": "Pro picks", "items": ["OEM", "Zomba", "Dieci", "Cristiano"] }
+    { "name": "Pro picks", "items": [
+      "OEM", "Zomba", "Dieci", "Cristiano"
+    ] }
   ],
   "boosts": [
-    { "name": "Pro picks", "items": ["(Alpha Reward) Gold Rush", "Sparkles", "Standard"] }
+    { "name": "Pro picks", "items": [
+      "(Alpha Reward) Gold Rush", "Sparkles", "Standard"
+    ] }
   ],
   "decals": [
     { "name": "Pro picks", "items": [
-      "Interstellar", "20XX", "Storm Watch",
-      "Team Vitality (2026)", "Karmine Corp (2026)", "Team Falcons (2026)", "Gentle Mates (2026)", "NRG (2026)",
-      "Spacestation Gaming (2026)", "Dignitas (2026)", "Furia (2026)", "Gen.G (2026)", "Shopify Rebellion (2026)",
-      "TSM (2026)", "Twisted Minds (2026)", "Ninjas In Pyjamas (2026)", "PWR (2026)", "Wildcard (2026)",
-      "KC Pioneers (2026)", "Geekay Esports (2026)", "FUT Esports (2026)",
-      "Hex Tide",
-      "Fennec: Huntress", "Fennec: Ombre", "Fennec: Hardline", "Fennec: Zeus", "Fennec: Edge Burst", "Fennec: Slimline",
-      "Octane: Shisa", "Octane: Lone Wolf", "Octane: Griffon", "Octane: Kilowatt",
-      "Dominus: MDGA", "Dominus: Pollo Caliente", "Dominus: Royalty", "Dominus: Aqueous", "Dominus: Distortion",
-      "Breakout: Turbo", "Breakout: Falchion", "Breakout: Heiwa", "Breakout: Shibuya", "Breakout: Turbo Huntress", "Breakout: Vice"
+      "Interstellar", "20XX", "Storm Watch", "Team Vitality (2026)", "Karmine Corp (2026)",
+      "Team Falcons (2026)", "Gentle Mates (2026)", "NRG (2026)", "Spacestation Gaming (2026)",
+      "Dignitas (2026)", "Furia (2026)", "Gen.G (2026)", "Shopify Rebellion (2026)", "TSM (2026)",
+      "Twisted Minds (2026)", "Ninjas In Pyjamas (2026)", "PWR (2026)", "Wildcard (2026)",
+      "KC Pioneers (2026)", "Geekay Esports (2026)", "FUT Esports (2026)", "Hex Tide",
+      "Fennec: Gentle Mates 2024", "Fennec: Huntress", "Fennec: Ombre", "Fennec: Hardline", "Fennec: Zeus",
+      "Fennec: Edge Burst", "Fennec: Slimline", "Octane: Shisa", "Octane: Lone Wolf", "Octane: Griffon",
+      "Octane: Kilowatt", "Dominus: MDGA", "Dominus: Pollo Caliente", "Dominus: Royalty", "Dominus: Aqueous",
+      "Dominus: Distortion", "Breakout: Turbo", "Breakout: Falchion", "Breakout: Heiwa", "Breakout: Shibuya",
+      "Breakout: Turbo Huntress", "Breakout: Vice"
+    ] },
+    { "name": "RLCS 2024", "items": [
+      "Gentle Mates 2024", "Complexity 2024", "Dignitas 2024", "Elevate 2024", "Endpoint 2024", "Furia 2024",
+      "G2 Esports 2024", "Gen.G 2024", "Ground Zero Gaming 2024", "Karmine Corp 2024", "KC Pioneers 2024",
+      "KRÜ 2024", "Limitless 2024", "Luminosity 2024", "M80 2024", "Moist Esports 2024",
+      "Ninjas In Pyjamas 2024", "NRG 2024", "OG 2024", "Oxygen Esports 2024", "PWR 2024", "Rebellion 2024",
+      "Resolve 2024", "Rule One 2024", "Solary 2024", "Spacestation Gaming 2024", "Team BDS 2024",
+      "Team Falcons 2024", "Team Secret 2024", "Team Vitality 2024", "TSM 2024", "Virtus.pro 2024",
+      "RLCS 2024", "RLCS Copenhagen Major 2024", "RLCS London Major 2024"
+    ] },
+    { "name": "RLCS 2025", "items": [
+      "Dignitas (2025)", "Furia (2025)", "Gen.G (2025)", "Gentle Mates (2025)", "Karmine Corp (2025)",
+      "Limitless 2025", "Luminosity (2025)", "NRG Esports (2025)", "Spacestation Gaming (2025)",
+      "Team BDS (2025)", "Team Falcons (2025)", "Team Vitality (2025)", "TSM (2025)",
+      "RLCS Birmingham Major 2025", "RLCS Raleigh Major 2025"
     ] }
   ]
 }
