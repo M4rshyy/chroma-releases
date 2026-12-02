@@ -13,10 +13,11 @@
       "Spacestation Gaming (2026)", "Dignitas (2026)", "Furia (2026)", "Gen.G (2026)", "Shopify Rebellion (2026)",
       "TSM (2026)", "Twisted Minds (2026)", "Ninjas In Pyjamas (2026)", "PWR (2026)", "Wildcard (2026)",
       "KC Pioneers (2026)", "Geekay Esports (2026)", "FUT Esports (2026)",
-      "Huntress", "Ombre", "Hardline", "Zeus", "Edge Burst", "Slimline", "Hex Tide",
-      "Shisa", "Lone Wolf", "Griffon", "Kilowatt",
-      "MDGA", "Pollo Caliente", "Royalty", "Aqueous", "Distortion",
-      "Turbo", "Falchion", "Heiwa", "Shibuya", "Turbo Huntress", "Vice"
+      "Hex Tide",
+      "Fennec: Huntress", "Fennec: Ombre", "Fennec: Hardline", "Fennec: Zeus", "Fennec: Edge Burst", "Fennec: Slimline",
+      "Octane: Shisa", "Octane: Lone Wolf", "Octane: Griffon", "Octane: Kilowatt",
+      "Dominus: MDGA", "Dominus: Pollo Caliente", "Dominus: Royalty", "Dominus: Aqueous", "Dominus: Distortion",
+      "Breakout: Turbo", "Breakout: Falchion", "Breakout: Heiwa", "Breakout: Shibuya", "Breakout: Turbo Huntress", "Breakout: Vice"
     ] }
   ]
 }
