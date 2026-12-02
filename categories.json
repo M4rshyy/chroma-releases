@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "wheels": [
+    { "name": "Popular", "items": ["Zomba", "Dieci", "OEM", "Draco", "Cristiano", "Tunica", "Chakram", "Septem", "Kalos", "Apex", "Sunset 1986", "Spiralis", "Hikari P5", "Yankii RL", "Gripstride HX", "Dieci-Oro"] },
+    { "name": "Pro picks", "items": ["OEM", "Zomba", "Dieci", "Draco", "Cristiano", "Tunica", "Septem", "Chakram", "Kalos", "Rival"] },
+    { "name": "Clean", "items": ["OEM", "Tunica", "Dieci", "Stern", "Veloce", "Lowrider", "Septem", "Kalos", "Spyder", "Lucci", "Almas", "Zeta", "Chrono", "K2", "Apex"] },
+    { "name": "Animated", "items": ["*: Infinite", "*: Holographic"] },
+    { "name": "Casual", "items": ["Sweet Tooth", "Doughnut", "Peppermint", "Watermelon", "Christmas Wreath", "Stuffed Crust", "Cupcake", "Hamster", "Shark Attack", "8-Ball", "Kiwi", "Llama", "Nomster", "Moonpaw", "Yolky"] }
+  ],
+  "boosts": [
+    { "name": "Popular", "items": ["(Alpha Reward) Gold Rush", "Standard", "Sparkles", "Hypernova", "Ion", "Nitrous", "Plasma", "Tachyon", "Neo-Thermal", "Dark Matter", "Flamethrower", "Toon Smoke", "Bubbles", "Accelerato", "Proton", "Helios", "Magmus"] },
+    { "name": "Pro picks", "items": ["Standard", "(Alpha Reward) Gold Rush", "Sparkles", "Hypernova", "Ion", "Nitrous", "Tachyon", "Dark Matter", "Neo-Thermal", "Thermal", "Proton"] },
+    { "name": "Clean", "items": ["Standard*", "Sparkles", "Ion*", "Nitrous", "Burnout", "Thermal*", "Tachyon", "Neo-Thermal", "Hypernova", "Dark Matter", "Supernova", "Quasar", "Cold Fusion"] },
+    { "name": "Casual", "items": ["Bubbles", "Confetti", "Money", "Rainbow", "Slime", "Snowflakes", "Sweet Tooth", "Taco", "Popcorn", "Pickle", "Watermelon", "Candy Corn", "Hearts", "Fish", "Toon Smoke", "Toon Flame", "Feather", "Flowers", "Party Horn", "Funfetti", "Unicorn Juice", "Candyfloss", "Xmas Lights"] }
+  ],
+  "decals": [
+    { "name": "Popular", "items": ["20XX", "Interstellar", "Hexed", "Heatwave", "Dissolver", "Labyrinth", "Wet Paint", "Mainframe", "Tiger Tiger", "Cosmological", "Constella", "Neural Network", "Fire God", "Pollo Caliente", "Bubbly", "Ripped Comic"] },
+    { "name": "Pro picks", "items": ["Interstellar", "20XX", "Heatwave", "Labyrinth", "Dissolver", "Hexed", "Wet Paint", "Mainframe", "Stripes", "Ombre"] },
+    { "name": "Clean", "items": ["Stripes", "Ombre", "Lightning", "Flames", "Stars", "Tech", "Vector", "Dot Matrix", "Reel Life", "Snakeskin", "Wings", "Distortion", "Tribal", "Multichrome"] },
+    { "name": "Casual", "items": ["Sticker Bomb", "Watermelon", "Skulls", "Huntress", "Kana", "Dragon", "Tumbling Blocks", "Martian Wind", "Lo Freq", "Merc with a Motor", "Bubbly", "Pollo Caliente"] }
+  ]
+}
